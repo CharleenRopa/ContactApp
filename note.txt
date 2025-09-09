@@ -1,0 +1,20 @@
+home page(all contacts)
+display  specific contact page
+add contact page
+edit page
+delete page
+
+contact_handler app functionality
+-add contact    
+    -name
+    -phone number
+    -email
+-edit contact
+-delete contact
+-search contact 
+
+
+
+
+
+

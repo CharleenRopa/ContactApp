@@ -1,0 +1,13 @@
+    # Virtual Environment
+    venv/
+    env/
+    # Byte-compiled / optimized / DLL files
+    __pycache__/
+    *.pyc
+    # Database
+    db.sqlite3
+    # IDE-specific files (e.g., for PyCharm, VS Code)
+    .idea/
+    .vscode/
+    # Sensitive data (e.g., local_settings.py if it contains secrets)
+    local_settings.py

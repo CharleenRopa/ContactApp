@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% load static %}
+{% block title %} Contact {% endblock%}
+
+{% block content %}
+    <h2>{{contact.name}}</h2>
+    <P><strong>Phone Number:</strong>{{contact.phonenumber}}</P>
+    <P><strong>Email</strong>{{contact.email}}</P>
+{% endblock %}

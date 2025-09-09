@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% load static %}
+{% block title %} Create Contact {% endblock%}
+
+{% block content %}
+<h1>Create Contact</h1>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type = "submit">Save</button>
+    <a href = "{% url 'contact_handler:homepage' %}"></a>
+</form>
+{% endblock %}
